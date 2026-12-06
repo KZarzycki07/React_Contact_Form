@@ -1,0 +1,220 @@
+#kontakt {
+  width: 200px;
+  flex-shrink: 0;
+  height: 70vh;
+  background-color: #f8fafc;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+#kontakt aside {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 100%;
+  width: 100%;
+}
+
+#kontakt aside > #wartosc p {
+  margin: 0;
+  text-align: center;
+}
+
+
+#kontakt .przycisk-bok {
+  color: rgb(1, 1, 1);
+  text-decoration: none;
+  font-size: 20px;
+  padding: 3px;
+  transition: 0.3s;
+  background-color: #2563eb;
+  border: none;
+  border-radius: 6px;
+}
+
+#kontakt .przycisk-bok:hover {
+  scale: 103%;
+  background-color: #1d4ed8;
+}
+
+
+#kontakt aside > #wartosc p {
+  margin: 0;
+}
+
+
+#layoutform {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+
+#layoutform form {
+  width: 30%;
+}
+
+#boxform {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #f8fafc;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 1px 0.9px 8px;
+}
+
+#boxform h3 {
+  margin: 0;
+}
+
+
+#boxform input {
+  padding: 10px;
+  border-radius: 6px;
+}
+
+
+#boxform select {
+  padding: 10px;
+  border-radius: 6px;
+}
+
+
+#boxform p {
+  margin: 0;
+}
+
+
+#boxform ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+#boxform li {
+  margin-bottom: 4px;
+}
+
+#boxform button[type="submit"] {
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+#boxform > div:last-child {
+  padding: 10px;
+  border-radius: 6px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+     
+}
+
+.navv:visited {
+    color: black;
+
+}
+
+.navv {
+     text-decoration: none;
+}
+
+
+#flexbox {
+    display: flex;
+    flex-direction: row;
+}
+
+#Omnie,#MojeStrony,#MojStack {
+width: 30%;
+margin-left: 5%;
+margin-top: 35px;
+display: flex;
+align-items: center;
+flex-direction: column;
+}
+
+#flexbox-info {
+    display: flex;
+    flex-direction: row;
+}
+
+#MojeStrony a {
+  text-decoration: none;
+  color: black;
+
+}
+
+#MojeStrony a:visited {
+  color: black;
+}
+
+#MojeStrony ol {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 20px;
+}
+
+#MojStack > ol > li {
+    font-size: 20px;
+
+}
+
+#Omnie {
+    font-size: 20px;
+}
+
+
+#Omnie, #MojeStrony, #MojStack {
+  background-color: #f8fafc;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.07);
+}
+
+#MojeStrony a:hover {
+  color: #4f46e5;
+}
+
+
+
+@media (max-width: 768px) {
+ #flexbox, #flexbox-info {
+    flex-direction: column;
+  }
+
+  #kontakt, #Omnie, #MojeStrony, #MojStack, #layoutform, #layoutform form {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    box-sizing: border-box;
+  }
+
+#Omnie,#MojeStrony,#MojStack {
+    margin-top: 20px;
+  }
+
+#layoutform {
+    min-height: 100vh;
+    overflow: visible;
+    padding: 16px;
+  }
+
+#layoutform form {
+    padding: 20px;
+  }
+#kontakt .przycisk-bok {
+    margin-top: 8px;
+    text-align: center;
+}
+
+}
