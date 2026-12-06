@@ -4,7 +4,7 @@ Strona wizytówkowa posaidająca stronę kontaktową (testową) a także formula
 
 Aplikacja posiada:
 
-- Opis moich zainteresowań
+- Opis moich zainteresowań względem stażu
 
 - Dane kontaktowe
 
